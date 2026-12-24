@@ -543,7 +543,7 @@ var overrides={
  var LO=[[1.0,-.95],[-.5,-.85],[-.2,.95],[.3,.9]]; /* 라벨(C,M,Y,K)이 분판 중심에서 떨어진 위치 */
  var S={v:0,zz:0,pl:1,en:1,sl:0,kr:0,nm:0,cvE:0,cvO:0,fill:0,end:0,ln:0},T=Object.assign({},S);
  var tgt=[0,0,0,0],melt=[0,0,0,0],on=[0,0,0,0],lastA=0,lastSig='',burst=0,curStg=-1,stgT=0;
- var stgs=['','{ 01 — Separation }','{ 02 — Interaction }','{ 03 — Registration }','{ 04 — Identity }','{ 05 — Gallery }','{ 06 — Closing }'],stgEl=$('#stg'),slg=$('#slg'),endt=$('#endt'),scr=$('#scr');
+ var stgs=[],stgEl=$('#stg'),slg=$('#slg'),endt=$('#endt'),scr=$('#scr');
  var gbs=[0,1,2,3].map(function(i){return document.getElementById('gb'+i)}),dms=[0,1,2,3].map(function(i){return document.getElementById('dm'+i)}),cms=[].slice.call(document.querySelectorAll('.cm'));
  var clickable=false;
  layers.forEach(function(L,i){L.style.cursor='pointer';L.addEventListener('click',function(){if(!clickable)return;var t=document.getElementById('cat'+(3-i));if(t)t.scrollIntoView()})});
